@@ -1,0 +1,14 @@
+.auth-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0f132d; padding: 24px; }
+.auth-card { width: min(95%, 420px); background: #181f3f; border-radius: 12px; padding: 20px; border: 1px solid #2f3d7e; box-shadow: 0 8px 22px rgba(0,0,0,0.3); color: #fff; }
+.auth-card h2 { margin-top: 0; margin-bottom: 16px; font-size: 1.4rem; }
+.auth-form { display: flex; flex-direction: column; gap: 10px; }
+.auth-form label { font-size: 0.85rem; margin-top: 6px; }
+.auth-form input { padding: 10px 10px; border-radius: 8px; border: 1px solid #4e5ecf; background: #fff; color: #111; }
+.auth-form input:focus { outline: 2px solid #6f88ff; }
+.start-btn { margin-top: 12px; background: #4a6cf7; border: none; color: #fff; border-radius: 8px; padding: 10px; cursor: pointer; font-weight: 700; width: 100%; }
+.role-grid { margin-top: 16px; display: grid; gap: 10px; }
+.role-btn { text-decoration: none; text-align: center; display: block; background: #2c3cad; color: #fff; border-radius: 8px; padding: 10px; font-weight: 700; }
+.role-btn:hover, .start-btn:hover { filter: brightness(1.07); }
+.auth-card p { margin: 10px 0; font-size: 0.9rem; color: #d8deff; }
+.auth-card a { color: #9fc2ff; text-decoration: none; }
+.auth-card a:hover { text-decoration: underline; }
